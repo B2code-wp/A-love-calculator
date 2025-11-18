@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Love Calculator</h1>
+            <p>Enter your names and details to find out your love score and compatibility!</p>
+        </header>
+
+        <main>
+            <form id="loveCalculatorForm" autocomplete="off">
+                <div class="form-section">
+                    <h2>Personal Information</h2>
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="yourName">Your Name:</label>
+                            <input type="text" id="yourName" name="yourName" required autocomplete="off" placeholder="e.g. Alice">
+                        </div>
+                        <div class="form-col">
+                            <label for="theirName">Their Name:</label>
+                            <input type="text" id="theirName" name="theirName" required autocomplete="off" placeholder="e.g. Bob">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h2>Astrological Details</h2>
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="zodiacSign">Your Zodiac Sign:</label>
+                            <select id="zodiacSign" name="zodiacSign" required>
+                                <option value="">Select your zodiac sign</option>
+                                <option value="Aries">Aries</option>
+                                <option value="Taurus">Taurus</option>
+                                <option value="Gemini">Gemini</option>
+                                <option value="Cancer">Cancer</option>
+                                <option value="Leo">Leo</option>
+                                <option value="Virgo">Virgo</option>
+                                <option value="Libra">Libra</option>
+                                <option value="Scorpio">Scorpio</option>
+                                <option value="Sagittarius">Sagittarius</option>
+                                <option value="Capricorn">Capricorn</option>
+                                <option value="Aquarius">Aquarius</option>
+                                <option value="Pisces">Pisces</option>
+                            </select>
+                        </div>
+                        <div class="form-col">
+                            <label for="theirZodiacSign">Their Zodiac Sign:</label>
+                            <select id="theirZodiacSign" name="theirZodiacSign" required>
+                                <option value="">Select their zodiac sign</option>
+                                <option value="Aries">Aries</option>
+                                <option value="Taurus">Taurus</option>
+                                <option value="Gemini">Gemini</option>
+                                <option value="Cancer">Cancer</option>
+                                <option value="Leo">Leo</option>
+                                <option value="Virgo">Virgo</option>
+                                <option value="Libra">Libra</option>
+                                <option value="Scorpio">Scorpio</option>
+                                <option value="Sagittarius">Sagittarius</option>
+                                <option value="Capricorn">Capricorn</option>
+                                <option value="Aquarius">Aquarius</option>
+                                <option value="Pisces">Pisces</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="birthday">Your Birthday:</label>
+                            <input type="date" id="birthday" name="birthday" required>
+                        </div>
+                        <div class="form-col">
+                            <label for="theirBirthday">Their Birthday:</label>
+                            <input type="date" id="theirBirthday" name="theirBirthday" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h2>Hobbies & Interests</h2>
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="hobbies">Your Hobbies (Hold Ctrl/Cmd to select multiple):</label>
+                            <select id="hobbies" name="hobbies" multiple size="5">
+                                <option value="painting">Painting or Drawing</option>
+                                <option value="yoga">Yoga or Pilates</option>
+                                <option value="hiking">Hiking or Nature Walks</option>
+                                <option value="cooking">Cooking or Baking</option>
+                                <option value="videogames">Playing Video Games</option>
+                                <option value="photography">Photography Walks</option>
+                                <option value="music">Learning an Instrument</option>
+                                <option value="reading">Reading Together or Book Club for Two</option>
+                                <option value="puzzles">Solving Puzzles or Board Games</option>
+                                <option value="cycling">Cycling or Rollerblading</option>
+                                <option value="gardening">Gardening</option>
+                                <option value="dancing">Dancing</option>
+                                <option value="kayaking">Kayaking or Paddleboarding</option>
+                                <option value="crafts">DIY or Craft Projects</option>
+                            </select>
+                        </div>
+                        <div class="form-col">
+                            <label for="theirHobbies">Their Hobbies (Hold Ctrl/Cmd to select multiple):</label>
+                            <select id="theirHobbies" name="theirHobbies" multiple size="5">
+                                <option value="painting">Painting or Drawing</option>
+                                <option value="yoga">Yoga or Pilates</option>
+                                <option value="hiking">Hiking or Nature Walks</option>
+                                <option value="cooking">Cooking or Baking</option>
+                                <option value="videogames">Playing Video Games</option>
+                                <option value="photography">Photography Walks</option>
+                                <option value="music">Learning an Instrument</option>
+                                <option value="reading">Reading Together or Book Club for Two</option>
+                                <option value="puzzles">Solving Puzzles or Board Games</option>
+                                <option value="cycling">Cycling or Rollerblading</option>
+                                <option value="gardening">Gardening</option>
+                                <option value="dancing">Dancing</option>
+                                <option value="kayaking">Kayaking or Paddleboarding</option>
+                                <option value="crafts">DIY or Craft Projects</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="calculate-btn">
+                        <span class="btn-text">Calculate Love Score</span>
+                        <span class="btn-icon">❤️</span>
+                    </button>
+                </div>
+            </form>
+
+            <div class="disclaimer">
+                <h3>Please Note: This Love Calculator does not predict your love life. It's just a game!</h3>
+            </div>
+        </main>
+    </div>
+
+    <!-- Background Animations -->
+    <div class="big-heart-bg">
+        <div class="big-heart"></div>
+    </div>
+
+    <div class="hearts-bg">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <div class="hearts-bg2">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <!-- Love Score Popup Modal -->
+    <div id="loveScorePopup" class="popup-overlay">
+        <div class="popup-content">
+            <h2>Your Love Score</h2>
+            <div id="loveScoreValue" class="score-display"></div>
+            <div id="loveMessage" class="message-display"></div>
+            <button onclick="closeLoveScorePopup()" class="close-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
